@@ -1,0 +1,23 @@
+.text-center {
+    text-align: center;
+}
+
+
+
+
+
+.flex {
+display: flex;
+} 
+
+
+.felx-col {
+    flex-direction: column;
+}
+
+
+.item-center {
+    align-items: center;
+}
+
+
